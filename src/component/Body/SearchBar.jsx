@@ -14,6 +14,8 @@ function filterData(searchText, restaurants) {
 const SearchBar = ({ restaurants, setRestaurants }) => {
   const [searchText, setSearchText] = useState(""); // this the way if react using hook
   // const [restaurants, setrestaurants] = useState(restaurantList);
+  console.log("render()");
+  
 
   const [searchClicked, setSearchClicked] = useState("false");
 
@@ -26,7 +28,6 @@ const SearchBar = ({ restaurants, setRestaurants }) => {
         value={searchText}
         onChange={(e) => setSearchText(e.target.value)}
       />
-      <h1>{searchClicked}</h1>
 
       {/* <button
         className="search-btn"

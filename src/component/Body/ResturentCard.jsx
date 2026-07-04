@@ -4,7 +4,7 @@ import { restaurantList } from "../../config";
 
 const ResturentCard = ({ image, name, cuisines, rating }) => {
   return (
-    <div className="card">
+    <div className="card" >
       <img src={image} alt={name} />
       <h2>{name}</h2>
       <h3>{cuisines ? cuisines.join(", ") : "No cuisines available"}</h3>
